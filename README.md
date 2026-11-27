@@ -1,14 +1,14 @@
 <h1>
 	<span>👋 Hello world! I'm Carl</span>
-	<img align="right" alt="Stars" src="https://img.shields.io/github/stars/carlhenriquex">
-	<img align="right" alt="Followers" src="https://img.shields.io/github/followers/carlhenriquex?style=social">
+	<img align="right" alt="Stars" src="https://img.shields.io/github/stars/carlhenriquesantos">
+	<img align="right" alt="Followers" src="https://img.shields.io/github/followers/carlhenriquesantos?style=social">
 </h1>
 
 <p align="center">
 	<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="computer" width="350px"> <br>
 	Desenvolvedor apaixonado por tecnologia, inovação e boas práticas de código. <br>
 	"Apaixone-se pelos problemas, não pela solução" - Uri Levini <br><br>
-	<img alt="Views" src="https://komarev.com/ghpvc/?username=carlhenriquex&label=profile%20views&color=blue&abbreviated=true"/>
+	<img alt="Views" src="https://komarev.com/ghpvc/?username=carlhenriquesantos&label=profile%20views&color=blue&abbreviated=true"/>
 </p>
 <br>
 
@@ -38,10 +38,10 @@
 <img src="https://skillicons.dev/icons?i=django,flask,nodejs,mysql,postgresql&theme=light" alt="skills logos"/>
 
 #### Front-end:
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap&theme=light" alt="skills logos"/>
+<img src="https://skillicons.dev/icons?i=typescript,html,css,bootstrap&theme=light" alt="skills logos"/>
 
 #### Infrastructure:
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,terraform,aws,jenkins,githubactions&theme=light" alt="skills logos"/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,terraform,aws,jenkins,githubactions,grafana,prometheus&theme=light" alt="skills logos"/>
 <br><br>
 
 <div>
