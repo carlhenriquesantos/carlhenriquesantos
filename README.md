@@ -38,7 +38,7 @@
 <img src="https://skillicons.dev/icons?i=django,flask,nodejs,mysql,postgresql&theme=light" alt="skills logos"/>
 
 #### Front-end:
-<img src="https://skillicons.dev/icons?i=typescript,html,css,bootstrap&theme=light" alt="skills logos"/>
+<img src="https://skillicons.dev/icons?i=html,css,typescript,react&theme=light" alt="skills logos"/>
 
 #### Infrastructure:
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,terraform,aws,jenkins,githubactions,grafana,prometheus&theme=light" alt="skills logos"/>
