@@ -40,7 +40,7 @@
 #### Front-end:
 <img src="https://skillicons.dev/icons?i=html,css,typescript,react&theme=light" alt="skills logos"/>
 
-#### Infrastructure:
+#### Infrastructure & DevOps:
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,terraform,aws,jenkins,githubactions,grafana,prometheus&theme=light" alt="skills logos"/>
 <br><br>
 
