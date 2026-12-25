@@ -45,8 +45,8 @@
 <br><br>
 
 <div>
-  <img src="https://ghstats.dev/api/card?username=carlhenriquex&theme=dark" alt="GitHub Stats Card"/> <br>
-  <img src="https://ghstats.dev/api/langs?username=carlhenriquex&theme=dark&border_radius=0&max_langs=12&layout=horizontal_list" alt="Top Languages" />
+  <img src="https://ghstats.dev/api/card?username=carlhenriquesantos&theme=dark" alt="GitHub Stats Card"/> <br>
+  <img src="https://ghstats.dev/api/langs?username=carlhenriquesantos&theme=dark&border_radius=0&max_langs=12&layout=horizontal_list" alt="Top Languages" />
 </div>
 
 ### Meu Portfólio Pessoal
