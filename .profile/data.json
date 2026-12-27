@@ -1,0 +1,512 @@
+{
+ "key": "e5b62476",
+ "stars": 7,
+ "contributions": 692,
+ "repos": 38,
+ "followers": 34,
+ "languages": [
+  [
+   "HTML",
+   195389
+  ],
+  [
+   "PHP",
+   176521
+  ],
+  [
+   "CSS",
+   159955
+  ],
+  [
+   "JavaScript",
+   76221
+  ],
+  [
+   "Python",
+   19500
+  ],
+  [
+   "TypeScript",
+   16360
+  ],
+  [
+   "HCL",
+   1618
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 27,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 0,
+  "longest": 7
+ },
+ "pins": [
+  {
+   "name": "inclusaodigital",
+   "url": "https://github.com/carlhenriquesantos/inclusaodigital",
+   "text": "Site desenvolvido para descrever um projeto de educação para jovens e adultos sobre inclusão digital.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "chamada-escolar",
+   "url": "https://github.com/carlhenriquesantos/chamada-escolar",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "aponti-fap-devops-turma5-2026",
+   "url": "https://github.com/carlhenriquesantos/aponti-fap-devops-turma5-2026",
+   "text": "",
+   "fork": false,
+   "stars": 4,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Dados-PI-Transforme-se",
+   "url": "https://github.com/carlhenriquesantos/Dados-PI-Transforme-se",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "aponti-fap-devops-turma5-2026",
+   "url": "https://github.com/carlhenriquesantos/aponti-fap-devops-turma5-2026",
+   "text": "",
+   "fork": false,
+   "stars": 4,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "biblioteca_DevOps_openSource",
+   "url": "https://github.com/carlhenriquesantos/biblioteca_DevOps_openSource",
+   "text": "Biblioteca pública open source para estudantes de DevOps.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "portfolio_turma130_transforme-se_senac",
+   "url": "https://github.com/carlhenriquesantos/portfolio_turma130_transforme-se_senac",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "chamada-escolar",
+   "url": "https://github.com/carlhenriquesantos/chamada-escolar",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "hardening-linux_lab",
+   "url": "https://github.com/carlhenriquesantos/hardening-linux_lab",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "typescript-react-nodejs_fundamentals",
+   "url": "https://github.com/carlhenriquesantos/typescript-react-nodejs_fundamentals",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "prometheus_lab",
+   "url": "https://github.com/carlhenriquesantos/prometheus_lab",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "grafana_lab",
+   "url": "https://github.com/carlhenriquesantos/grafana_lab",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "devopshub",
+   "url": "https://github.com/carlhenriquesantos/devopshub",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "cloud-init_lab",
+   "url": "https://github.com/carlhenriquesantos/cloud-init_lab",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "gestao_de_tarefas-php",
+   "url": "https://github.com/carlhenriquesantos/gestao_de_tarefas-php",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "github_secrets_demo",
+   "url": "https://github.com/carlhenriquesantos/github_secrets_demo",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "hardening-container",
+   "url": "https://github.com/carlhenriquesantos/hardening-container",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Dockerfile",
+   "topics": []
+  },
+  {
+   "name": "Kubernetes",
+   "url": "https://github.com/carlhenriquesantos/Kubernetes",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "app_node-compose",
+   "url": "https://github.com/carlhenriquesantos/app_node-compose",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "vagrant-docker",
+   "url": "https://github.com/carlhenriquesantos/vagrant-docker",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "villain",
+   "url": "https://github.com/carlhenriquesantos/villain",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "testesDeSoftware_nodeJs",
+   "url": "https://github.com/carlhenriquesantos/testesDeSoftware_nodeJs",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "projeto-vagrant-jenkins",
+   "url": "https://github.com/carlhenriquesantos/projeto-vagrant-jenkins",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "aponti-projeto-jenkins",
+   "url": "https://github.com/carlhenriquesantos/aponti-projeto-jenkins",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "pipeline-jenkins-nodejs",
+   "url": "https://github.com/carlhenriquesantos/pipeline-jenkins-nodejs",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "terraform",
+   "url": "https://github.com/carlhenriquesantos/terraform",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HCL",
+   "topics": []
+  },
+  {
+   "name": "gta6-leak",
+   "url": "https://github.com/carlhenriquesantos/gta6-leak",
+   "text": "LAB do curso \"Sistema de informação\" da Faculdade São Luís. Disciplina: Auditoria e segurança de sistemas",
+   "fork": true,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "Dados-PI-Transforme-se",
+   "url": "https://github.com/carlhenriquesantos/Dados-PI-Transforme-se",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "informaticaParaInternet_SENAI",
+   "url": "https://github.com/carlhenriquesantos/informaticaParaInternet_SENAI",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "django-library-crud",
+   "url": "https://github.com/carlhenriquesantos/django-library-crud",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "PI-backendPython-BFD2025",
+   "url": "https://github.com/carlhenriquesantos/PI-backendPython-BFD2025",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "logica-da-programacao",
+   "url": "https://github.com/carlhenriquesantos/logica-da-programacao",
+   "text": "Repositório reservados para meu desenvolvimento pessoal em Lógica da programação em diferentes linguagens.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "site_teacher_janaina",
+   "url": "https://github.com/carlhenriquesantos/site_teacher_janaina",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "carlhenriquesantos-portfolio",
+   "url": "https://github.com/carlhenriquesantos/carlhenriquesantos-portfolio",
+   "text": "Meu portfólio pessoal de currículo e projetos na área tech.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "projeto_dio_linux_serverweb",
+   "url": "https://github.com/carlhenriquesantos/projeto_dio_linux_serverweb",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "projetos-dio",
+   "url": "https://github.com/carlhenriquesantos/projetos-dio",
+   "text": "Repositório para salvar todos os projetos didáticos desenvolvidos na plataforma DIO.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "paisconectapi",
+   "url": "https://github.com/carlhenriquesantos/paisconectapi",
+   "text": "API dos dados para alimentar o frontend da aplicação Pais conect.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "inclusaodigital",
+   "url": "https://github.com/carlhenriquesantos/inclusaodigital",
+   "text": "Site desenvolvido para descrever um projeto de educação para jovens e adultos sobre inclusão digital.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "DIO",
+   "url": "https://github.com/carlhenriquesantos/DIO",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "dio-lab-open-source",
+   "url": "https://github.com/carlhenriquesantos/dio-lab-open-source",
+   "text": "Repositório do lab \"Contribuindo em um Projeto Open Source no GitHub\" da Digital Innovation One.",
+   "fork": true,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "projetophpdavid",
+   "url": "https://github.com/carlhenriquesantos/projetophpdavid",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "carlhenriquesantos",
+   "url": "https://github.com/carlhenriquesantos/carlhenriquesantos",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}

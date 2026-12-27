@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "login": "carlhenriquesantos",
+  "seed": "#4285F4",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "wave"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Carlos H. Santos",
+    "subtitle": "Eu construo aplicações modernas e escaláveis.",
+    "typing": true,
+    "avatarShape": "pill",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Recife, PE"
+      },
+      {
+        "icon": "code",
+        "label": "JavaScript · Python"
+      },
+      {
+        "icon": "brand:infinityfree",
+        "label": "DevSecOps"
+      }
+    ]
+  },
+  "about": {
+    "title": "Sobre mim",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Developer & DevOps Engineer"
+      },
+      {
+        "icon": "work",
+        "label": "Professor de DevOps"
+      },
+      {
+        "icon": "school",
+        "label": "Formado ADS & Formando Ciência da Computação"
+      },
+      {
+        "icon": "brand:infinityfree",
+        "label": "CI/CD ● Automação  ● Segurança ● Monitoramento"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tecnologias",
+    "groups": [
+      {
+        "title": "Principais",
+        "items": [
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:nodedotjs",
+            "label": "NodeJS"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
+          }
+        ]
+      },
+      {
+        "title": "Ferramentas",
+        "items": [
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          },
+          {
+            "icon": "brand:linux",
+            "label": "Linux"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:kubernetes",
+            "label": "Kubernetes"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "aponti-fap-devops-turma5-2026",
+      "chamada-escolar",
+      "Dados-PI-Transforme-se",
+      "PI-backendPython-BFD2025"
+    ],
+    "overrides": {
+      "Dados-PI-Transforme-se": {
+        "icon": "brand:nodedotjs",
+        "shape": "cookie"
+      },
+      "PI-backendPython-BFD2025": {
+        "icon": "brand:python"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "Atividades no GitHub",
+    "stars": "Estrelas recebidas",
+    "contributions": "Contribuições este ano",
+    "repos": "Repositórios Públicos",
+    "followers": "Seguidores",
+    "calendar": "Últimos 21 dias",
+    "weekdays": "DSTQQSS",
+    "languages": "Linguagens nos meus repositórios",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Sequência",
+    "current": "Sequência atual",
+    "longest": "Maior sequência este ano",
+    "days": "dias"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "web_traffic",
+        "url": "https://carloshenriquesantos.com.br"
+      },
+      {
+        "icon": "brand:whatsapp",
+        "url": "https://"
+      }
+    ],
+    "variant": "chip",
+    "fill": "brand",
+    "card": true,
+    "shape": "pill"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "Meu site",
+        "url": "https://carloshenriquesantos.com",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "Minha biblioteca",
+        "url": "https://carloshenriquesantos.com",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
