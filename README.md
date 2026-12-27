@@ -1,88 +1,21 @@
-<h1>
-	<span>👋 Hello world! I'm Carl</span>
-	<img align="right" alt="Stars" src="https://img.shields.io/github/stars/carlhenriquesantos">
-	<img align="right" alt="Followers" src="https://img.shields.io/github/followers/carlhenriquesantos?style=social">
-</h1>
-
-<p align="center">
-	<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="computer" width="350px"> <br>
-	Desenvolvedor apaixonado por tecnologia, inovação e boas práticas de código. <br>
-	"Apaixone-se pelos problemas, não pela solução" - Uri Levini <br><br>
-	<img alt="Views" src="https://komarev.com/ghpvc/?username=carlhenriquesantos&label=december%20profile%20views&color=blue&abbreviated=true"/>
-</p>
-<br>
-
-## Back-End Software Scientist | Web Developer & DevOps Specialist
-
-<!-- Badges -->
-<div display="flex">
-	<img src="https://img.shields.io/badge/%F0%9F%92%BB-Technology-white?style=flat&labelColor=1e1c28" alt="Static Badge" width="108px">
-	<img src="https://img.shields.io/badge/DevOps%20engineer-white?style=flat&labelColor=1e1c28&logo=kubernetes&logoColor=white" alt="DevOps" width="155px">
-	<img src="https://img.shields.io/badge/Web%20development-white?style=flat&logo=rss&logoColor=FFFFFF&labelColor=1e1c28" alt="Static Badge" width="155px">
-</div>
-<br><br>
-
-### Certifications
-![BFD Softex](https://img.shields.io/badge/BFD%20Softex%20Python%20Certification-fff?style=flat&logo=python&logoColor=FFFFFF&labelColor=1e1c28)
-![FAST Cyber-2025](https://img.shields.io/badge/CESAR%20FAST%20Certified%20Cybersecurity%20introduction-fff?style=flat&logo=redhat&logoColor=FFFFFF&labelColor=1e1c28)
-![SENAI IT-2026](https://img.shields.io/badge/SENAI%20Certified%20IT%20management-fff?style=flat&logo=icloud&logoColor=FFFFFF&labelColor=1e1c28)
-![SENAC Front-2026](https://img.shields.io/badge/SENAC%20Certified%20Frontend-fff?style=flat&logo=devbox&logoColor=FFFFFF&labelColor=1e1c28)
-<br><br>
-
-### Minhas Stacks
-
-#### Languages:
-<img src="https://skillicons.dev/icons?i=python,js,php&theme=light" alt="skills logos"/>
-
-#### Back-end:
-<img src="https://skillicons.dev/icons?i=django,flask,nodejs,mysql,postgresql&theme=light" alt="skills logos"/>
-
-#### Front-end:
-<img src="https://skillicons.dev/icons?i=html,css,typescript,react&theme=light" alt="skills logos"/>
-
-#### Infrastructure & DevOps:
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,terraform,aws,gcp,jenkins,githubactions,grafana,prometheus&theme=light" alt="skills logos"/>
-<br><br>
-
-<div>
-  <img src="https://ghstats.dev/api/card?username=carlhenriquesantos&theme=dark" alt="GitHub Stats Card"/> <br>
-  <img src="https://ghstats.dev/api/langs?username=carlhenriquesantos&theme=dark&border_radius=0&max_langs=12&layout=horizontal_list" alt="Top Languages" />
-</div>
-
-### Meu Portfólio Pessoal
-[![Carlbytes](https://img.shields.io/badge/carlbytes.com-fff?style=flat&logo=rss&logoColor=FFFFFF&labelColor=1e1c28)](https://carlbytes.online)
-<br><br>
-
-───────── • ────────────────── • ────────────────── • ────────────────── • ─────────
-<br><br>
-
-</div>
-
-## 👨‍🎓 Sobre mim
-
-- 💻 Formado em **Desenvolvimento de Sistemas**, **Design Grafico** e graduando em **Ciência da Computação**  
-- 🎯 Focado em **Backend**, **DevOps**, **Cloud**, e **Servidores**  
-- 🔬 Interesse especial em **Mecatrônica** e suas aplicações em tecnologias e IoT
-- ♟️ Apaixonado por **Damas**, **Xadrez**, **filosofia**, **futebol**, e por tudo que desafia minha mente a se tornar melhor 
-- ➡️ Para mais detalhes e certificações visite o meu **portfólio pessoal:** https://carlbytes.online
-
-
-
-## 🔄️ Projetos em construção
-- Portfólio pessoal
-- Back-end com Node.js "Do zero ao Mei"
-- Portfólio da turma
- 
-
 <div align="center">
-  <br><br>
-  ───────── • ────────────────── • ────────────────── • ────────────────── • ─────────
-  <br><br>
-  
-  ## 💬 Connect with me
-  
-   **Email profissional:** carlhenriquedev@gmail.com <br>
-   **LinkedIn:** [![LinkedIn](https://img.shields.io/badge/in/carlhenriquex-fff?style=flat&logo=linkedin&logoColor=FFFFFF&labelColor=1e1c28)](https://www.linkedin.com/in/carloshenriquex/)
-  ou confira meus repositórios aqui no GitHub!
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-dark.svg" width="100%" alt="Hi, I&#x27;m Carlos H. Santos"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-dark.svg" width="22.361%" alt=""></picture><a href="https://carloshenriquesantos.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-dark.svg" width="36.221%" alt="web_traffic"></picture></a><a href="https://"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-dark.svg" width="19.054%" alt="whatsapp"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-dark.svg" width="22.361%" alt=""></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-dark.svg" width="100%" alt="Sobre mim"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-dark.svg" width="100%" alt="Tecnologias"></picture>
+
+<a href="https://github.com/carlhenriquesantos/aponti-fap-devops-turma5-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-aponti-fap-devops-turma5-2026-dark.svg"><img src="assets/project-aponti-fap-devops-turma5-2026-dark.svg" width="49%" alt="aponti-fap-devops-turma5-2026"></picture></a>&nbsp;<a href="https://github.com/carlhenriquesantos/chamada-escolar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-chamada-escolar-dark.svg"><img src="assets/project-chamada-escolar-dark.svg" width="49%" alt="chamada-escolar"></picture></a>
+
+<a href="https://github.com/carlhenriquesantos/Dados-PI-Transforme-se"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-dados-pi-transforme-se-dark.svg"><img src="assets/project-dados-pi-transforme-se-dark.svg" width="49%" alt="Dados-PI-Transforme-se"></picture></a>&nbsp;<a href="https://github.com/carlhenriquesantos/PI-backendPython-BFD2025"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pi-backendpython-bfd2025-dark.svg"><img src="assets/project-pi-backendpython-bfd2025-dark.svg" width="49%" alt="PI-backendPython-BFD2025"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-dark.svg" width="100%" alt="Atividades no GitHub"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-dark.svg" width="100%" alt="Sequência"></picture>
+
+<a href="https://carloshenriquesantos.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-dark.svg" width="auto" alt="Meu site"></picture></a>&nbsp;&nbsp;<a href="https://carloshenriquesantos.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-dark.svg" width="auto" alt="Minha biblioteca"></picture></a>
 
 </div>
