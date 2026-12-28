@@ -18,6 +18,4 @@
 
 <a href="https://carloshenriquesantos.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="Meu site"></picture></a>&nbsp;&nbsp;<a href="https://carloshenriquesantos.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="Minha biblioteca"></picture></a>
 
-<a href="https://metawka.github.io/expressive-profile/?from=carlhenriquesantos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
-
 </div>
