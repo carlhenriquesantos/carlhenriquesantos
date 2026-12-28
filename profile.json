@@ -33,7 +33,7 @@
       },
       {
         "icon": "code",
-        "label": "JavaScript · Python"
+        "label": "Desenvolvedor web"
       },
       {
         "icon": "brand:infinityfree",
@@ -157,14 +157,13 @@
         "url": "https://carloshenriquesantos.com.br"
       },
       {
-        "icon": "brand:whatsapp",
-        "url": "https://"
+        "icon": "brand:gmail",
+        "url": "carlhenriquedev@gmail.com"
       }
     ],
     "variant": "chip",
-    "fill": "brand",
-    "card": true,
-    "shape": "pill"
+    "fill": "filled",
+    "card": true
   },
   "buttons": {
     "items": [
