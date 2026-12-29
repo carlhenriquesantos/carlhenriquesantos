@@ -1,25 +1,25 @@
 {
- "key": "c5298bdf",
+ "key": "a0ecfa8a",
  "stars": 7,
  "contributions": 720,
- "repos": 39,
+ "repos": 38,
  "followers": 34,
  "languages": [
-  [
-   "HTML",
-   195831
-  ],
   [
    "PHP",
    176521
   ],
   [
+   "HTML",
+   157931
+  ],
+  [
    "CSS",
-   160908
+   135906
   ],
   [
    "JavaScript",
-   76221
+   74427
   ],
   [
    "Python",
@@ -118,9 +118,13 @@
    {
     "c": 21,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -435,15 +439,6 @@
    "name": "site_teacher_janaina",
    "url": "https://github.com/carlhenriquesantos/site_teacher_janaina",
    "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "carlhenriquesantos-portfolio",
-   "url": "https://github.com/carlhenriquesantos/carlhenriquesantos-portfolio",
-   "text": "Meu portfólio pessoal de currículo e projetos na área tech.",
    "fork": false,
    "stars": 0,
    "language": "HTML",
